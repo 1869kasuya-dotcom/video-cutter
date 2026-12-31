@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>25MB・30MBの動画は何分？Gmail・LINE・AIに送れる上限一覧｜動画の切り分け</title>
+    <meta name="description" content="標準の画質（720p）なら、30MBは約2分15秒、25MBは約1分50秒が目安です。Gmail・LINE・Discordと、Gemini・ChatGPT・Claudeに送れる上限を一覧にしました。上限を超える動画を、画質を落とさずに分けて送る手順もわかります。">
+    <link rel="canonical" href="https://1869kasuya-dotcom.github.io/video-cutter/guide.html">
+
+    <!-- LINEやSNSで共有したときの表示（OGP） -->
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="og:site_name" content="動画の切り分け">
+    <meta property="og:title" content="25MB・30MBの動画は何分？送れる上限は？">
+    <meta property="og:description" content="画質ごとの長さと、Gmail・LINE・Discord・AIに送れる上限を一覧にしました。">
+    <meta property="og:url" content="https://1869kasuya-dotcom.github.io/video-cutter/guide.html">
+    <meta property="og:image" content="https://1869kasuya-dotcom.github.io/video-cutter/ogp.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="1本の長いフィルムを、はさみで4つに切り分ける絵">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="icon.png" type="image/png">
+    <link rel="apple-touch-icon" href="icon.png">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- 検索エンジンに、サイトの中の位置（パンくず）を伝える情報 -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "動画の切り分け", "item": "https://1869kasuya-dotcom.github.io/video-cutter/" },
+          { "@type": "ListItem", "position": 2, "name": "送れる上限の一覧", "item": "https://1869kasuya-dotcom.github.io/video-cutter/guide.html" }
+        ]
+      }
+    </script>
+  </head>
+
+  <body>
+    <header class="top">
+      <nav class="w" aria-label="現在地"><a href="./"><img src="icon.png" width="28" height="28" alt="">動画の切り分け</a><span aria-current="page">送れる上限の一覧</span></nav>
+    </header>
+
+    <main class="page">
+      <section>
+        <div class="w">
+          <h1><span class="nb">25MB・30MBの動画は何分？</span><span class="nb">送れる上限は？</span></h1>
+          <p>標準の画質（720p）なら、30MBは約2分15秒、25MBは約1分50秒が目安です。送れる上限は、Gmailが25MB、LINEが5分までです。超える動画は、無料の<a href="./">動画の切り分け</a>で分割すると<span class="nb">送れます。</span></p>
+          <ul class="toc">
+            <li><a href="#length">長さの目安</a></li>
+            <li><a href="#limit">送れる上限</a></li>
+            <li><a href="#split">分けて送る</a></li>
+            <li><a href="#faq">よくある疑問</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="length">
+        <div class="w">
+          <h2><span class="nb">25MB・30MBに</span><span class="nb">入る長さは？</span></h2>
+          <p>画質が高いほど、短く<span class="nb">なります。</span></p>
+          <table class="len">
+            <thead>
+              <tr><th>選ぶ画質</th><th>25MB</th><th>30MB</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>きれい<small>1080p</small></td><td style="--w:15%">45秒</td><td style="--w:18%">55秒</td></tr>
+              <tr><td>標準<small>720p</small></td><td style="--w:37%">1分50秒</td><td style="--w:45%">2分15秒</td></tr>
+              <tr><td>軽い<small>480p</small></td><td style="--w:83%">4分10秒</td><td style="--w:100%">5分</td></tr>
+            </tbody>
+          </table>
+          <p class="panel"><b>何本に分かれる？</b><br>元の容量（MB）を28で割ると、おおよその本数が<span class="nb">分かります。</span></p>
+          <p class="s">「動画の切り分け」で圧縮したときの目安です。圧縮しない「そのまま」は、元の動画しだいです。iPhoneの画面収録（7分46秒・約355MB）は13本になり、1本は<span class="nb">8〜52秒でした。</span></p>
+        </div>
+      </section>
+
+      <section id="limit">
+        <div class="w">
+          <h2>動画を送れる容量の上限は？</h2>
+          <p>Gmailは25MB、LINEは5分、Claudeは30MBまで<span class="nb">送れます。</span></p>
+          <table class="lim">
+            <tbody>
+              <tr><th colspan="2">メール・チャット</th></tr>
+              <tr><td><a href="https://support.google.com/mail/answer/6584?hl=ja">Gmail</a><small>1通に付けるファイルの合計</small></td><td>25MB</td></tr>
+              <tr><td>LINE<small>長さの上限。超えた分は切れる</small></td><td>5分</td></tr>
+              <tr><td><a href="https://support.discord.com/hc/en-us/articles/25444343291031-File-Attachments-FAQ">Discord</a><small>無料プランの1ファイル</small></td><td>20MB</td></tr>
+            </tbody>
+            <tbody id="ai">
+              <tr><th colspan="2">AI</th></tr>
+              <tr><td><a href="https://support.google.com/gemini/answer/14903178?hl=ja">Gemini</a><small>無料プランの合計。有料は1時間</small></td><td>5分</td></tr>
+              <tr><td><a href="https://help.openai.com/en/articles/20001708-analyze-uploaded-videos-with-video-understanding">ChatGPT</a><small>有料プランの1ファイル。mp4とwebm</small></td><td>512MB</td></tr>
+              <tr><td><a href="https://support.claude.com/en/articles/12111783">Claude</a><small>「コード実行」で使う1ファイル</small></td><td>30MB</td></tr>
+              <tr><td><a href="https://support.microsoft.com/en-us/microsoft-365-copilot/file-formats-supported-by-microsoft-365-copilot">Copilot</a><small>チャットは動画に対応していない</small></td><td class="no">不可</td></tr>
+            </tbody>
+          </table>
+          <p class="s">名前を押すと、公式の説明が<span class="nb">開きます。</span><span class="nb">2026年12月31日に確認しました。</span></p>
+          <a class="more" href="ai.html#which">動画を読み込めるAIの違い</a>
+        </div>
+      </section>
+
+      <section id="split">
+        <div class="w">
+          <h2><span class="nb">上限を超える動画は、</span><span class="nb">どうやって送る？</span></h2>
+          <p>送れる大きさに分割して、1本ずつ送ります。手順は<span class="nb">3つです。</span></p>
+          <ol class="howto">
+            <li>
+              <h3>動画を選ぶ</h3>
+              <p>「動画を選ぶ」を押して、分けたい動画を1本選びます。iPhoneなら、写真アプリの動画をそのまま選べます。</p>
+              <img src="guide-1.webp" width="780" height="616" loading="lazy" alt="最初の画面にある、黄色い「動画を選ぶ」ボタン">
+            </li>
+            <li>
+              <h3>大きさと画質を決める</h3>
+              <p>1本の上限を、送り先に合わせて選びます。ちょうどいい数字がなければ、「ほか」で入れます。画質は、最初の「そのまま」で大丈夫です。決まったら「分ける」を押します。</p>
+              <img src="guide-2.webp" width="780" height="1266" loading="lazy" alt="1本の上限を25MB・30MB・500MB・ほかから選び、画質を決めて「分ける」を押す画面">
+            </li>
+            <li>
+              <h3>保存する</h3>
+              <p>iPhoneは「すべて保存（mp4）」を押し、「ビデオを保存」を選ぶと写真アプリに入ります。パソコンは「まとめて保存（ZIP）」が早いです。</p>
+              <img src="guide-3.webp" width="780" height="574" loading="lazy" alt="分かれた動画の一覧と、「すべて保存（mp4）」ボタン">
+            </li>
+          </ol>
+          <a class="btn go" href="./">動画を分割する</a>
+        </div>
+      </section>
+
+      <section id="faq">
+        <div class="w">
+          <h2>よくある疑問</h2>
+          <h3><span class="nb">Claudeに30MBを超える</span><span class="nb">動画を渡すには？</span></h3>
+          <p>30MB以下に分割して、順番に渡します。<a href="./">動画の切り分け</a>なら、最初の設定のまま、ブラウザだけで無料で分けられます。Claudeは、コードを動かして画像と文字に変えて読み取ります。このとき使えるファイルが、1つ<span class="nb">30MBまでです。</span></p>
+          <h3><span class="nb">LINEやGeminiの</span><span class="nb">「5分」に収めるには？</span></h3>
+          <p>1本が5分以内になるように分割して、1本ずつ送ります。<a href="./">動画の切り分け</a>では、「分ける」を押す前に「1本 約4分」のように出るので、5分以内になる上限を選びます。画質が「標準」なら、60MBが<span class="nb">目安です。</span></p>
+          <h3><span class="nb">分割すると、</span><span class="nb">画質や容量は変わる？</span></h3>
+          <p>圧縮せずに分割すれば、画質は変わりません（無劣化）。「動画の切り分け」では「そのまま」を選びます。合計の容量も、元の動画と<span class="nb">ほぼ同じです。</span></p>
+        </div>
+      </section>
+
+      <section>
+        <div class="w">
+          <h2><span class="nb">動画の分割は、</span><span class="nb">どの方法がいい？</span></h2>
+          <p>送れる容量に合わせて自動で分けたいなら「動画の切り分け」、1〜2か所だけ切るならiPhoneの写真アプリが<span class="nb">向いています。</span></p>
+          <table class="pick">
+            <thead>
+              <tr><th>方法</th><th>向いている場面</th></tr>
+            </thead>
+            <tbody>
+              <tr class="best"><td><b>動画の切り分け</b><small>ブラウザだけ</small></td><td>容量に合わせて、自動で分ける</td></tr>
+              <tr><td>写真アプリ<small>iPhone</small></td><td>1〜2か所だけ切る</td></tr>
+              <tr><td><a href="https://github.com/mifi/lossless-cut">LosslessCut</a><small>パソコンの無料アプリ</small></td><td>1時間を超える動画を切る</td></tr>
+              <tr><td><a href="https://ffmpeg.org/">FFmpeg</a><small>パソコンの無料ソフト</small></td><td>何本もまとめて処理する</td></tr>
+            </tbody>
+          </table>
+          <a class="btn go" href="./">動画を分割する</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="w">
+        <p class="links"><a href="ai.html">動画をAIに学習させるには？</a><a href="./#foot">気になること（よくある質問）</a><a href="en.html" hreflang="en" lang="en">English</a></p>
+        <p class="s credit">更新日：2026年12月31日</p>
+      </div>
+    </footer>
+  </body>
+</html>

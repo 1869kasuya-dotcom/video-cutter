@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>動画をAIに学習させるには？読み込めるAIの違いと頼み方｜動画の切り分け</title>
+    <meta name="description" content="動画をAIに学習させるには、動画を読み込ませ、内容をノートにまとめさせ、次からそのノートを読ませます。Gemini・ChatGPT・Claude・Copilotの違いと、コピーして使える頼み方、実際に試した結果を紹介します。">
+    <link rel="canonical" href="https://1869kasuya-dotcom.github.io/video-cutter/ai.html">
+
+    <!-- LINEやSNSで共有したときの表示（OGP） -->
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="og:site_name" content="動画の切り分け">
+    <meta property="og:title" content="動画をAIに学習させるには？">
+    <meta property="og:description" content="動画を読み込めるAIの違いと、はじめての人向けの手順。コピーして使える頼み方つき。">
+    <meta property="og:url" content="https://1869kasuya-dotcom.github.io/video-cutter/ai.html">
+    <meta property="og:image" content="https://1869kasuya-dotcom.github.io/video-cutter/ogp.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="1本の長いフィルムを、はさみで4つに切り分ける絵">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="icon.png" type="image/png">
+    <link rel="apple-touch-icon" href="icon.png">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- 検索エンジンに、サイトの中の位置（パンくず）を伝える情報 -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "動画の切り分け", "item": "https://1869kasuya-dotcom.github.io/video-cutter/" },
+          { "@type": "ListItem", "position": 2, "name": "AIに学習させる", "item": "https://1869kasuya-dotcom.github.io/video-cutter/ai.html" }
+        ]
+      }
+    </script>
+  </head>
+
+  <body>
+    <header class="top">
+      <nav class="w" aria-label="現在地"><a href="./"><img src="icon.png" width="28" height="28" alt="">動画の切り分け</a><span aria-current="page">AIに学習させる</span></nav>
+    </header>
+
+    <main class="page">
+      <section>
+        <div class="w">
+          <h1><span class="nb">動画をAIに</span><span class="nb">学習させるには？</span></h1>
+          <p>動画をAIに学習させるには、動画を読み込ませ、内容をノートにまとめさせ、次からそのノートを読ませます。専門の知識は要りません。Gemini・ChatGPT・Claudeと会話する<span class="nb">だけです。</span></p>
+
+          <div class="panel"><svg class="pic" viewBox="0 0 356 92" role="img" aria-label="動画を小さく分けて、AIが読み、ノートに残すまでの流れ"><rect class="f" x="4" y="14" width="66" height="40" rx="3"/><path class="h" d="M7.6 18h6.0v4h-6.0z"/><path class="h" d="M20.8 18h6.0v4h-6.0z"/><path class="h" d="M34.0 18h6.0v4h-6.0z"/><path class="h" d="M47.2 18h6.0v4h-6.0z"/><path class="h" d="M60.4 18h6.0v4h-6.0z"/><path class="h" d="M7.6 46h6.0v4h-6.0z"/><path class="h" d="M20.8 46h6.0v4h-6.0z"/><path class="h" d="M34.0 46h6.0v4h-6.0z"/><path class="h" d="M47.2 46h6.0v4h-6.0z"/><path class="h" d="M60.4 46h6.0v4h-6.0z"/><rect class="v" x="8" y="26" width="58" height="16" rx="1.5"/><path class="w" d="M32 28v12l10 -6z"/><path class="a" d="M79 34h14m-5 -5l5 5l-5 5"/><rect class="f" x="103" y="14" width="21" height="40" rx="3"/><path class="h" d="M105.6 18h5.2v4h-5.2z"/><path class="h" d="M116.1 18h5.2v4h-5.2z"/><path class="h" d="M105.6 46h5.2v4h-5.2z"/><path class="h" d="M116.1 46h5.2v4h-5.2z"/><rect class="v" x="107" y="26" width="13" height="16" rx="1.5"/><text class="n" x="113.5" y="39.2">1</text><rect class="f" x="127" y="14" width="21" height="40" rx="3"/><path class="h" d="M129.6 18h5.2v4h-5.2z"/><path class="h" d="M140.1 18h5.2v4h-5.2z"/><path class="h" d="M129.6 46h5.2v4h-5.2z"/><path class="h" d="M140.1 46h5.2v4h-5.2z"/><rect class="v" x="131" y="26" width="13" height="16" rx="1.5"/><text class="n" x="137.5" y="39.2">2</text><rect class="f" x="151" y="14" width="21" height="40" rx="3"/><path class="h" d="M153.6 18h5.2v4h-5.2z"/><path class="h" d="M164.1 18h5.2v4h-5.2z"/><path class="h" d="M153.6 46h5.2v4h-5.2z"/><path class="h" d="M164.1 46h5.2v4h-5.2z"/><rect class="v" x="155" y="26" width="13" height="16" rx="1.5"/><text class="n" x="161.5" y="39.2">3</text><path class="a" d="M181 34h14m-5 -5l5 5l-5 5"/><path class="b" d="M213 10h42a8 8 0 0 1 8 8v26a8 8 0 0 1 -8 8h-26l-9 9v-9h-7a8 8 0 0 1 -8 -8v-26a8 8 0 0 1 8 -8z"/><text class="ai" x="234" y="38.5">AI</text><path class="a" d="M272 34h14m-5 -5l5 5l-5 5"/><path class="b" d="M297 6h30l11 11v45h-41z"/><path class="b" d="M327 6v11h11"/><path class="m" d="M304 29h27"/><path class="l" d="M304 39h27M304 49h18"/><text class="p" x="37" y="86">動画</text><text class="p" x="137.5" y="86">小さく分ける</text><text class="p" x="234" y="86">AIが読む</text><text class="p" x="316" y="86">ノートに残す</text></svg></div>
+          <ul class="toc">
+            <li><a href="#which">読み込めるAI</a></li>
+            <li><a href="#how">手順と頼み方</a></li>
+            <li><a href="#result">試した結果</a></li>
+            <li><a href="#faq">よくある疑問</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <div class="w">
+          <h2><span class="nb">「AIに学習させる」</span><span class="nb">とは？</span></h2>
+          <p>「学習させる」「覚えさせる」と言われるやり方は、3つあります。はじめての人には、2つ目の「ノートに残す」が<span class="nb">向いています。</span></p>
+          <table class="pick two">
+            <thead>
+              <tr><th>やり方</th><th>どうなるか</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>その場で渡す</td><td>その会話の中だけで使える</td></tr>
+              <tr class="best"><td><b>ノートに残す</b></td><td>次の会話でも、何度でも使える</td></tr>
+              <tr><td>AIを作り直す</td><td>AIの答え方が変わる（企業や開発者向け）</td></tr>
+            </tbody>
+          </table>
+          <p>動画を渡しただけでは、AI本体は覚えません。だから、ノートに残して、次から<span class="nb">読ませます。</span></p>
+        </div>
+      </section>
+
+      <section id="which">
+        <div class="w">
+          <h2><span class="nb">動画を読み込めるAIは</span><span class="nb">どれ？</span></h2>
+          <p>映像と音声の両方を読み込めるのは、Geminiと、ChatGPTの有料プランです。Claudeは、静止画と文字に変えて読みます。Copilotのチャットは、動画に対応していません。</p>
+          <table class="pick ox">
+            <thead>
+              <tr><th>AI</th><th>映像</th><th>音声</th><th>上限</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Gemini</td><td>○</td><td>○</td><td>無料で5分</td></tr>
+              <tr><td>ChatGPT</td><td>○</td><td>○</td><td>512MB</td></tr>
+              <tr><td>Claude</td><td>△</td><td>△</td><td>30MB</td></tr>
+              <tr><td>Copilot</td><td class="no">×</td><td class="no">×</td><td>渡せない</td></tr>
+            </tbody>
+          </table>
+          <ul>
+            <li><b>無料で試したい：</b>Geminiが<span class="nb">手軽です。</span></li>
+            <li><b>ChatGPT（有料）やClaudeを使っている：</b>そのAIで<span class="nb">始められます。</span></li>
+            <li><b>Copilotを使っている：</b>文字起こしか、ほかのAIで作ったノートを<span class="nb">渡します。</span></li>
+          </ul>
+          <p class="s">2026年12月31日に、公式の説明で確認しました（<a href="https://support.google.com/gemini/answer/14903178?hl=ja">Gemini</a>・<a href="https://help.openai.com/en/articles/20001708-analyze-uploaded-videos-with-video-understanding">ChatGPT</a>・<a href="https://support.claude.com/en/articles/12111783">Claude</a>・<a href="https://support.microsoft.com/en-us/microsoft-365-copilot/file-formats-supported-by-microsoft-365-copilot">Copilot</a>）。作者が試したのは<span class="nb">Claudeです。</span></p>
+        </div>
+      </section>
+
+      <section id="how">
+        <div class="w">
+          <h2><span class="nb">動画をAIに</span><span class="nb">学習させる手順</span></h2>
+          <ol class="howto one">
+            <li>
+              <h3>動画を、小さく分ける</h3>
+              <p>文章や画像は、そのままAIに渡せます。動画は容量が大きいので、AIの上限に収まる大きさに分けます。無料の<a href="./">動画の切り分け</a>を使うと、長い動画が1本30MB以下のmp4に、自動で分かれます。iPhoneのmovもmp4になり、映像と音声は両方とも<span class="nb">残ります。</span></p>
+              <p><a href="guide.html#ai">AIごとの、動画の上限を見る</a></p>
+            </li>
+            <li>
+              <h3>AIに渡して、読み取らせる</h3>
+              <p>分けた動画を順番に渡し、<span class="nb">こう頼みます。</span></p>
+              <pre class="say">添付した動画を、画面と音声の両方から読み取ってください。
+
+・そのまま読めないときは、コードで静止画と文字に変えてください。
+・画面の文字は、そのまま書き出してください。
+・音声と字幕が違うときは、字幕を優先してください。
+・聞き取れない所や、自信のない言葉は、そう書いてください。
+・「全部渡しました」と言うまで、まとめないでください。</pre>
+              <button class="copy">この頼み方をコピー</button>
+            </li>
+            <li>
+              <h3>ノートにまとめさせる</h3>
+              <p>全部渡し終えたら、こう頼みます。</p>
+              <pre class="say">全部渡しました。あとで使えるノートにまとめてください。
+
+・要点、手順、判断のしかたに分けてください。
+・動画の発言と、あなたの解釈を分けてください。
+・確認できた範囲（何分何秒まで）と、抜けを書いてください。</pre>
+              <button class="copy">この頼み方をコピー</button>
+            </li>
+            <li>
+              <h3>次から、ノートを読ませる</h3>
+              <p>できたノートを、次の場所に入れます。別の会話でも<span class="nb">読んでくれます。</span></p>
+              <table class="pick">
+                <tbody>
+                  <tr><td>Claude・ChatGPT</td><td><b>プロジェクト</b></td></tr>
+                  <tr><td>Gemini・Copilot</td><td><b>ノートブック</b><small>Copilotは、Microsoft 365の契約が必要</small></td></tr>
+                </tbody>
+              </table>
+              <p>入れたら、<span class="nb">こう頼みます。</span></p>
+              <pre class="say">このノートに沿って、○○を作ってください。
+ノートのどこを使ったかも、教えてください。</pre>
+              <button class="copy">この頼み方をコピー</button>
+            </li>
+          </ol>
+          <a class="btn go" href="./">動画を分割する</a>
+        </div>
+      </section>
+
+      <section id="result">
+        <div class="w">
+          <h2><span class="nb">Claudeで</span><span class="nb">試した結果</span></h2>
+          <p>2026年12月31日に、解説動画の画面収録を25本、Claudeに読み取らせました。画面の文字と図、話の内容の両方を読み取り、要点・手順・判断のしかたを分けたノートに<span class="nb">なりました。</span></p>
+          <p>前半の収録1本は、こう分けて<span class="nb">渡しました。</span></p>
+          <dl class="tiles panel"><div><dt>元の動画</dt><dd>7分46秒</dd><dd class="s">約355MB</dd></div><div><dt>分けた結果</dt><dd>13本</dd><dd class="s">1本30MB以下</dd></div><div><dt>書き起こし</dt><dd>約30秒</dd><dd class="s">45秒の動画1本</dd></div></dl>
+          <p>Claudeの公式の対応形式に、動画は入っていません<span class="nb">（<a href="https://support.claude.com/en/articles/8241126-upload-files-to-claude">公式</a>）。</span>それでも、コードを動かせるClaudeに30MB以下のmp4を渡すと、静止画と文字に変えて<span class="nb">読み取れました。</span></p>
+        </div>
+      </section>
+
+      <section>
+        <div class="w">
+          <h2><span class="nb">うまくいかなかった所と、</span><span class="nb">直し方</span></h2>
+          <ul class="fix">
+            <li><p>専門用語を聞き違える。「訴求」が「速急」に<span class="nb">なりました。</span></p><p>字幕のある動画では、字幕を<span class="nb">優先させる</span></p></li>
+            <li><p>途中の動画を渡し忘れても、まとめが<span class="nb">できてしまう。</span></p><p>「確認できた範囲」を<span class="nb">書かせる</span></p></li>
+            <li><p>動画の内容に、AIの考えが<span class="nb">混ざる。</span></p><p>動画の発言とAIの解釈を、分けて<span class="nb">書かせる</span></p></li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="faq">
+        <div class="w">
+          <h2>よくある疑問</h2>
+          <h3><span class="nb">動画以外のデータも、</span><span class="nb">学習させられますか？</span></h3>
+          <p>できます。文章・PDF・画像は、たいてい分けずに渡せます。録音は、文字に変えさせてから、同じようにノートにまとめさせます。ノートがたまるほど、自分専用のAIに<span class="nb">近づきます。</span></p>
+          <h3><span class="nb">渡した動画は、</span><span class="nb">AIの学習に使われますか？</span></h3>
+          <p>サービスと設定によって違います。個人向けのClaudeは、学習に使わせるかを設定で選べます<span class="nb">（<a href="https://privacy.claude.com/ja/articles/12109829">公式</a>）。</span>AIに渡した動画は、そのAIのサービスに送られます。会社の動画は、社内のルールを先に<span class="nb">確かめてください。</span></p>
+          <h3><span class="nb">ほかの人の動画を、</span><span class="nb">学習させてもいいですか？</span></h3>
+          <p>自分で撮った動画か、使う許可のある動画なら安心です。ほかの人の動画は、著作権と、動画サイトの利用規約の両方を、先に確かめて<span class="nb">ください。</span></p>
+        </div>
+      </section>
+
+      <section>
+        <div class="w">
+          <h2><span class="nb">このツールも、</span><span class="nb">AIと作りました</span></h2>
+          <p>「動画の切り分け」は、長い動画をAIに読み込ませたくて、作者がClaudeと会話しながら作った無料のツールです。中身は<a href="https://github.com/1869kasuya-dotcom/video-cutter">GitHub</a>で<span class="nb">公開しています。</span></p>
+          <a class="btn go" href="./">動画を分割する</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="w">
+        <p class="links"><a href="guide.html">送れる容量の一覧と、くわしい手順</a><a href="./#foot">気になること（よくある質問）</a><a href="en.html" hreflang="en" lang="en">English</a></p>
+        <p class="s credit">更新日：2026年12月31日</p>
+      </div>
+    </footer>
+
+    <script>
+      // 「コピー」を押したら、すぐ上の文をコピーする
+      for (const button of document.querySelectorAll('.copy')) {
+        const label = button.textContent;
+        button.onclick = async () => {
+          const text = button.previousElementSibling;
+          try {
+            await navigator.clipboard.writeText(text.textContent);
+            button.textContent = 'コピーしました';
+          } catch {
+            getSelection().selectAllChildren(text);
+            button.textContent = '文を選びました。長押しでコピーできます';
+          }
+          setTimeout(() => (button.textContent = label), 3000);
+        };
+      }
+    </script>
+  </body>
+</html>

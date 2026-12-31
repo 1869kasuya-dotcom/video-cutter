@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Split Video by File Size – Free, No Upload | Video Splitter</title>
+    <meta name="description" content="Split a long video into MP4 parts under 30 MB for email, chat or AI tools, or pick any size from 5 to 1000 MB. Free, in your browser on iPhone, Android, Windows and Mac. No upload, no watermark.">
+    <link rel="canonical" href="https://1869kasuya-dotcom.github.io/video-cutter/en.html">
+    <link rel="alternate" hreflang="ja" href="https://1869kasuya-dotcom.github.io/video-cutter/">
+    <link rel="alternate" hreflang="en" href="https://1869kasuya-dotcom.github.io/video-cutter/en.html">
+    <link rel="alternate" hreflang="x-default" href="https://1869kasuya-dotcom.github.io/video-cutter/en.html">
+
+    <!-- LINEやSNSで共有したときの表示（OGP） -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="Video Splitter">
+    <meta property="og:title" content="Split a long video into parts under 30 MB">
+    <meta property="og:description" content="Pick a video and get short MP4 files. Free, no upload, no watermark.">
+    <meta property="og:url" content="https://1869kasuya-dotcom.github.io/video-cutter/en.html">
+    <meta property="og:image" content="https://1869kasuya-dotcom.github.io/video-cutter/ogp-en.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Scissors cutting one long film strip into four pieces">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="icon.png" type="image/png">
+    <link rel="apple-touch-icon" href="icon.png">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- 検索エンジンに、何のページかを伝える情報。画面に書いてあることだけを入れる -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Video Splitter",
+        "alternateName": "動画の切り分け",
+        "url": "https://1869kasuya-dotcom.github.io/video-cutter/en.html",
+        "image": "https://1869kasuya-dotcom.github.io/video-cutter/ogp-en.png",
+        "description": "A free tool that splits a long video into MP4 parts under 30 MB. Your video stays on your device.",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "iOS, Android, Windows, macOS",
+        "browserRequirements": "iPhone needs iOS 16.4 or later",
+        "inLanguage": "en",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    </script>
+  </head>
+
+  <body data-v="pick">
+    <ol id="steps" class="w" aria-label="Progress">
+      <li><i>1</i>Choose</li>
+      <li><i>2</i>Split</li>
+      <li><i>3</i>Save</li>
+    </ol>
+
+    <header class="w v-pick">
+      <h1>Split a long video into parts <span class="nb"><span class="mk">under 30 MB</span></span></h1>
+      <p><b>Free, no app needed.</b> Pick a video and get short MP4 files.</p>
+    </header>
+
+    <!-- 1. 動画を選ぶ -->
+    <section id="film" aria-label="Video">
+      <input type="file" id="file" accept="video/*,.mov,.mp4,.m4v,.mkv,.webm,.ts,.mts,.m2ts,.3gp">
+      <label id="drop" for="file">
+        <span class="fv"><img id="fv" src="film-first.webp" width="1090" height="519" alt="Scissors cutting one long film strip into four pieces"></span>
+        <span class="btn go">Choose a video</span>
+        <span id="dropn">or drop a video here</span>
+      </label>
+      <div id="strip" hidden>
+        <div id="thumbs"></div>
+        <div id="cuts"></div>
+      </div>
+    </section>
+
+    <main class="w">
+      <div role="status" aria-live="polite"><p id="msg" hidden></p></div>
+
+      <ul id="safe" class="v-pick">
+        <li><div>Nothing is uploaded<span>Your video stays on your device</span></div></li>
+        <li><div>Quality is kept<span>“Original” is the default</span></div></li>
+        <li><div>Your original is safe<span>Parts are saved as new files</span></div></li>
+      </ul>
+
+      <!-- 説明。検索する人とAIが、何のツールかをここで読み取る -->
+      <div class="about v-pick">
+        <section>
+          <h2>How to split a video by file size</h2>
+          <ol class="howto pics">
+            <li>
+              <div class="panel"><svg class="pic" viewBox="0 0 140 96" role="img" aria-label="Choosing one video from a list on a phone"><rect class="b" x="38" y="5" width="64" height="86" rx="9"/><path class="l" d="M62 12h16"/><rect class="g" x="45" y="20" width="24" height="18" rx="2.5"/><path class="gp" d="M54 25v8l7 -4z"/><rect class="g" x="71" y="20" width="24" height="18" rx="2.5"/><path class="gp" d="M80 25v8l7 -4z"/><rect class="g" x="45" y="41" width="24" height="18" rx="2.5"/><path class="gp" d="M54 46v8l7 -4z"/><rect class="k" x="71" y="41" width="24" height="18" rx="2.5"/><path class="ip" d="M80 46v8l7 -4z"/><rect class="g" x="45" y="62" width="24" height="18" rx="2.5"/><path class="gp" d="M54 67v8l7 -4z"/><rect class="g" x="71" y="62" width="24" height="18" rx="2.5"/><path class="gp" d="M80 67v8l7 -4z"/><circle class="k2" cx="96" cy="42" r="8"/><path class="c" d="M92.4 42.2l2.6 2.6l4.8 -5.2"/></svg></div>
+              <div><h3>Choose a video</h3><p>Pick one MP4, MOV, MKV or WebM file.</p></div>
+            </li>
+            <li>
+              <div class="panel"><svg class="pic" viewBox="0 0 140 96" role="img" aria-label="Setting 30 MB as the largest size of a part"><rect class="f" x="32" y="12" width="76" height="44" rx="3"/><path class="h" d="M35.3 16h6.0v4h-6.0z"/><path class="h" d="M48.0 16h6.0v4h-6.0z"/><path class="h" d="M60.7 16h6.0v4h-6.0z"/><path class="h" d="M73.3 16h6.0v4h-6.0z"/><path class="h" d="M86.0 16h6.0v4h-6.0z"/><path class="h" d="M98.7 16h6.0v4h-6.0z"/><path class="h" d="M35.3 48h6.0v4h-6.0z"/><path class="h" d="M48.0 48h6.0v4h-6.0z"/><path class="h" d="M60.7 48h6.0v4h-6.0z"/><path class="h" d="M73.3 48h6.0v4h-6.0z"/><path class="h" d="M86.0 48h6.0v4h-6.0z"/><path class="h" d="M98.7 48h6.0v4h-6.0z"/><rect class="v" x="36" y="24" width="68" height="20" rx="1.5"/><path class="w" d="M63.8 27.7v12.600000000000001l10.5 -6.300000000000001z"/><path class="l" d="M32 66v10M108 66v10M34 71h72M39 67l-5 4l5 4M101 67l5 4l-5 4"/><rect class="k" x="44" y="61" width="52" height="21" rx="10.5"/><text class="t" x="70" y="76">30 MB</text></svg></div>
+              <div><h3>Set the size</h3><p>Not sure? Keep the first settings.</p></div>
+            </li>
+            <li>
+              <div class="panel"><svg class="pic" viewBox="0 0 140 96" role="img" aria-label="Saving the three finished parts"><rect class="f" x="14" y="8" width="34" height="40" rx="3"/><path class="h" d="M16.8 12h5.7v4h-5.7z"/><path class="h" d="M28.2 12h5.7v4h-5.7z"/><path class="h" d="M39.5 12h5.7v4h-5.7z"/><path class="h" d="M16.8 40h5.7v4h-5.7z"/><path class="h" d="M28.2 40h5.7v4h-5.7z"/><path class="h" d="M39.5 40h5.7v4h-5.7z"/><rect class="v" x="18" y="20" width="26" height="16" rx="1.5"/><text class="n y" x="31.0" y="33.2">1</text><rect class="f" x="53" y="8" width="34" height="40" rx="3"/><path class="h" d="M55.8 12h5.7v4h-5.7z"/><path class="h" d="M67.2 12h5.7v4h-5.7z"/><path class="h" d="M78.5 12h5.7v4h-5.7z"/><path class="h" d="M55.8 40h5.7v4h-5.7z"/><path class="h" d="M67.2 40h5.7v4h-5.7z"/><path class="h" d="M78.5 40h5.7v4h-5.7z"/><rect class="v" x="57" y="20" width="26" height="16" rx="1.5"/><text class="n y" x="70.0" y="33.2">2</text><rect class="f" x="92" y="8" width="34" height="40" rx="3"/><path class="h" d="M94.8 12h5.7v4h-5.7z"/><path class="h" d="M106.2 12h5.7v4h-5.7z"/><path class="h" d="M117.5 12h5.7v4h-5.7z"/><path class="h" d="M94.8 40h5.7v4h-5.7z"/><path class="h" d="M106.2 40h5.7v4h-5.7z"/><path class="h" d="M117.5 40h5.7v4h-5.7z"/><rect class="v" x="96" y="20" width="26" height="16" rx="1.5"/><text class="n y" x="109.0" y="33.2">3</text><path class="a" d="M70 54v18m-7 -7l7 7l7 -7"/><path class="l3" d="M40 72v12a4 4 0 0 0 4 4h52a4 4 0 0 0 4 -4v-12"/></svg></div>
+              <div><h3>Split and save</h3><p>Press “Split”, then save the MP4 parts.</p></div>
+            </li>
+          </ol>
+          <p>Video Splitter is a free web tool that splits a long video into MP4 parts under 30 MB. It runs in the browser on iPhone, Android, Windows and Mac, with no app, sign-up or watermark.</p>
+          <p class="s">The size limit can be anything from 5 to 1000 MB.</p>
+        </section>
+        <section class="ill">
+          <div class="panel"><svg class="pic" viewBox="0 0 356 92" role="img" aria-label="A video is split into parts, read by an AI, and kept as notes"><rect class="f" x="4" y="14" width="66" height="40" rx="3"/><path class="h" d="M7.6 18h6.0v4h-6.0z"/><path class="h" d="M20.8 18h6.0v4h-6.0z"/><path class="h" d="M34.0 18h6.0v4h-6.0z"/><path class="h" d="M47.2 18h6.0v4h-6.0z"/><path class="h" d="M60.4 18h6.0v4h-6.0z"/><path class="h" d="M7.6 46h6.0v4h-6.0z"/><path class="h" d="M20.8 46h6.0v4h-6.0z"/><path class="h" d="M34.0 46h6.0v4h-6.0z"/><path class="h" d="M47.2 46h6.0v4h-6.0z"/><path class="h" d="M60.4 46h6.0v4h-6.0z"/><rect class="v" x="8" y="26" width="58" height="16" rx="1.5"/><path class="w" d="M32 28v12l10 -6z"/><path class="a" d="M79 34h14m-5 -5l5 5l-5 5"/><rect class="f" x="103" y="14" width="21" height="40" rx="3"/><path class="h" d="M105.6 18h5.2v4h-5.2z"/><path class="h" d="M116.1 18h5.2v4h-5.2z"/><path class="h" d="M105.6 46h5.2v4h-5.2z"/><path class="h" d="M116.1 46h5.2v4h-5.2z"/><rect class="v" x="107" y="26" width="13" height="16" rx="1.5"/><text class="n" x="113.5" y="39.2">1</text><rect class="f" x="127" y="14" width="21" height="40" rx="3"/><path class="h" d="M129.6 18h5.2v4h-5.2z"/><path class="h" d="M140.1 18h5.2v4h-5.2z"/><path class="h" d="M129.6 46h5.2v4h-5.2z"/><path class="h" d="M140.1 46h5.2v4h-5.2z"/><rect class="v" x="131" y="26" width="13" height="16" rx="1.5"/><text class="n" x="137.5" y="39.2">2</text><rect class="f" x="151" y="14" width="21" height="40" rx="3"/><path class="h" d="M153.6 18h5.2v4h-5.2z"/><path class="h" d="M164.1 18h5.2v4h-5.2z"/><path class="h" d="M153.6 46h5.2v4h-5.2z"/><path class="h" d="M164.1 46h5.2v4h-5.2z"/><rect class="v" x="155" y="26" width="13" height="16" rx="1.5"/><text class="n" x="161.5" y="39.2">3</text><path class="a" d="M181 34h14m-5 -5l5 5l-5 5"/><path class="b" d="M213 10h42a8 8 0 0 1 8 8v26a8 8 0 0 1 -8 8h-26l-9 9v-9h-7a8 8 0 0 1 -8 -8v-26a8 8 0 0 1 8 -8z"/><text class="ai" x="234" y="38.5">AI</text><path class="a" d="M272 34h14m-5 -5l5 5l-5 5"/><path class="b" d="M297 6h30l11 11v45h-41z"/><path class="b" d="M327 6v11h11"/><path class="m" d="M304 29h27"/><path class="l" d="M304 39h27M304 49h18"/><text class="p" x="37" y="86">Video</text><text class="p" x="137.5" y="86">Split</text><text class="p" x="234" y="86">AI reads</text><text class="p" x="316" y="86">Notes</text></svg></div>
+          <div>
+            <h2>How do I give a long video to an AI tool?</h2>
+            <p>Split it to fit the tool’s limit, then upload the parts one at a time. Every MP4 part keeps both picture and sound. To make an AI learn from a video, ask it to write notes, save them, and have it read those notes in later chats.</p>
+            <table>
+              <tbody>
+                <tr><th><a href="https://support.google.com/gemini/answer/14903178">Gemini</a></th><td>5 minutes in total, 1 hour on paid plans</td></tr>
+                <tr><th><a href="https://help.openai.com/en/articles/20001708-analyze-uploaded-videos-with-video-understanding">ChatGPT</a></th><td>512 MB per file, on paid plans</td></tr>
+                <tr><th><a href="https://support.claude.com/en/articles/12111783">Claude</a></th><td>30 MB per file; it turns the video into images and text with code</td></tr>
+                <tr><th><a href="https://support.microsoft.com/en-us/microsoft-365-copilot/file-formats-supported-by-microsoft-365-copilot">Copilot</a></th><td>No video in chat; give it a transcript or notes</td></tr>
+              </tbody>
+            </table>
+            <p class="s">Checked on <span class="nb">December 31, 2026.</span></p>
+          </div>
+        </section>
+        <section class="ill">
+          <div class="panel"><dl class="tiles"><div><dt>Gmail</dt><dd>25 MB</dd></div><div><dt>Discord</dt><dd>20 MB</dd></div><div><dt>Claude</dt><dd>30 MB</dd></div></dl></div>
+          <div>
+            <h2>What if my video is too large to send?</h2>
+            <p>Split it into parts that are smaller than the limit, and send them one at a time. The limit is <a href="https://support.google.com/mail/answer/6584">25 MB per email in Gmail</a>, all attachments together, and <a href="https://support.discord.com/hc/en-us/articles/25444343291031-File-Attachments-FAQ">20 MB per file on Discord without Nitro</a>.</p>
+          </div>
+        </section>
+        <section class="last">
+          <h2>Can I split a video without losing quality?</h2>
+          <p>Yes. The default setting, “Original”, cuts the video without re-encoding it, so the quality stays the same. Only a scene that cannot be cut to fit the limit is compressed.</p>
+        </section>
+      </div>
+
+      <!-- 2. 画質と容量を決める -->
+      <div id="set" class="v-set" hidden>
+        <div class="vid">
+          <div id="info"></div>
+          <button id="again">Change</button>
+        </div>
+        <fieldset>
+          <legend>How large can each part be?</legend>
+          <div id="chips"></div>
+          <label id="limrow" for="lim" hidden><input id="lim" type="number" inputmode="numeric" min="5" max="1000" step="1" value="30">MB or less (5–1000)</label>
+          <p id="tip" hidden></p>
+        </fieldset>
+        <fieldset id="qs">
+          <legend>Which quality?</legend>
+        </fieldset>
+        <label class="ov" for="ov" id="ovrow" hidden>
+          <input type="checkbox" id="ov">
+          <span>Overlap parts by 2 seconds<small>Keeps words from being cut off in transcripts</small></span>
+        </label>
+      </div>
+
+      <!-- 作業中 -->
+      <div id="prog" class="v-work">
+        <p id="pct">0<small>%</small></p>
+        <progress id="bar" max="1" value="0" hidden aria-label="Progress"></progress>
+        <p id="now"></p>
+        <div id="keep">
+          <p id="keep1"></p>
+          <p id="keep2" class="s"></p>
+        </div>
+        <button id="bell" hidden></button>
+        <p id="belln" class="s" role="status"></p>
+      </div>
+
+      <!-- 3. 保存する -->
+      <section id="out" class="v-done" hidden>
+        <h2 id="sum"></h2>
+        <p class="s" id="note"></p>
+        <p class="s"><b>Do not delete the original until you have played the parts.</b></p>
+        <ol id="list"></ol>
+        <div class="sub" id="more">
+          <button id="redo">Change settings and split again</button>
+          <button id="other" class="v-done">Choose another video</button>
+          <button id="del" hidden>Delete the parts</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- 画面の下に固定するボタン -->
+    <div id="act">
+      <div class="w">
+        <p id="est" class="v-set"></p>
+        <div id="acts">
+          <button class="go v-set" id="start">Split</button>
+          <button class="go v-done" id="zip" disabled>Save all as ZIP</button>
+          <button class="v-done" id="all" disabled>Save all (MP4)</button>
+          <button id="cont" hidden>All saved – make the rest</button>
+          <button id="stop" hidden>Stop</button>
+        </div>
+      </div>
+    </div>
+
+    <footer id="foot">
+      <div class="w">
+        <h2>Questions</h2>
+        <details>
+          <summary>Which quality should I choose?</summary>
+          <div>
+            <p>“Original” is right for most videos. If you would rather have fewer parts, choose a compressed quality:</p>
+            <ul>
+              <li><b>High:</b> slides and small text</li>
+              <li><b>Standard:</b> videos for AI tools and transcripts</li>
+              <li><b>Light:</b> as few parts as possible</li>
+            </ul>
+            <p>Except for “Original”, 60 fps videos become 30 fps.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Is my video uploaded anywhere?</summary>
+          <div>
+            <p>No. It is processed on your device, and the original file is not changed.</p>
+            <p>To count visits, the page tells a Google service that it was opened. Nothing about your video is included.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Where do the saved parts go?</summary>
+          <div>
+            <p><b>iPhone:</b> choose “Save Video” to put them in Photos, or “Save to Files” for the Files app.</p>
+            <p><b>Computer and Android:</b> your Downloads folder.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Can I switch to another tab or app while it works?</summary>
+          <div>
+            <p><b>Computer:</b> yes. Press “Notify me when done” to get a notification.</p>
+            <p><b>iPhone:</b> it stops when you lock the screen or switch apps, and picks up when you come back.</p>
+            <p><b>Android:</b> it may stop when you switch to another app.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Which video formats can I use?</summary>
+          <div>
+            <p>MP4, MOV (iPhone), M4V, MKV, WebM, and MTS or M2TS from camcorders. AVI, WMV, FLV and MPG do not work. ProRes may not work.</p>
+            <p>iPhone needs iOS 16.4 or later. For 4K or videos longer than an hour, a computer is more reliable.</p>
+          </div>
+        </details>
+        <details id="help">
+          <summary>What if it does not work?</summary>
+          <div>
+            <p><b>It stops halfway:</b> finished parts are kept in supported browsers. Choose the same video again to continue. If it keeps stopping, try “Light”, or use Chrome or Edge on a computer.</p>
+            <p><b>The format does not work, or the colors look wrong:</b> convert it to MP4 with the free <a href="https://handbrake.fr/">HandBrake</a>, then try again.</p>
+            <p><b>You prefer a desktop app:</b> the free <a href="https://github.com/mifi/lossless-cut">LosslessCut</a> can also split by size without re-encoding.</p>
+            <p><b>You use the command line:</b> this FFmpeg command makes 720p parts of about 2 minutes, usually under 30 MB. Replace input.mov with your file name.</p>
+            <pre id="cmd">ffmpeg -i input.mov -vf "scale='if(gt(iw,ih),-2,720)':'if(gt(iw,ih),720,-2)',fps=30" -c:v libx264 -pix_fmt yuv420p -b:v 1500k -maxrate 1700k -bufsize 1700k -c:a aac -b:a 128k -force_key_frames "expr:gte(t,n_forced*120)" -f segment -segment_time 120 -reset_timestamps 1 part_%03d.mp4</pre>
+            <button id="copy">Copy the command</button>
+          </div>
+        </details>
+
+        <p class="links"><a href="./" hreflang="ja" lang="ja">日本語</a></p>
+
+        <section id="terms" class="s">
+          <h2>Please note</h2>
+          <ul>
+            <li>Do not delete the original until you have played the saved parts.</li>
+            <li>Use videos that you recorded or have permission to use.</li>
+            <li>This is a free tool. It may not work with every video, and its author is not responsible for any loss caused by using it.</li>
+            <li>It may change or close without notice.</li>
+          </ul>
+        </section>
+
+        <p class="s credit">Its author built this tool in conversation with Claude, to get long videos into AI tools.<br>Built with <a href="https://mediabunny.dev">Mediabunny</a> (MPL-2.0) and its AAC encoder, which includes FFmpeg.</p>
+      </div>
+    </footer>
+
+    <script src="mediabunny.js"></script>
+    <script src="en.js"></script>
+    <script src="app.js"></script>
+    <script src="counter.js"></script>
+  </body>
+</html>
