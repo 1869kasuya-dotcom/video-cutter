@@ -1662,3 +1662,84 @@ details ol {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+/* ---------- 画面の低いパソコン ---------- */
+/* 質問2つと「分ける」が、スクロールせずに見えるように詰める */
+@media (min-width: 700px) and (max-height: 780px) {
+  #steps {
+    padding-block: 8px 6px;
+  }
+  body[data-v='set'] main {
+    padding-top: 12px;
+  }
+  .vid {
+    margin-bottom: 12px;
+  }
+  #set fieldset {
+    margin-bottom: 16px;
+  }
+  #set legend {
+    margin-bottom: 6px;
+  }
+  /* 何本に分かれるかと「分ける」を、横に並べる */
+  body[data-v='set'] #act .w:has(#cont[hidden]) {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: 24px;
+  }
+  body[data-v='set'] #act .w:has(#cont[hidden]) #est {
+    margin: 0;
+    text-align: left;
+  }
+}
+/* さらに低いときは、画質の絵を名前の横に置く */
+@media (min-width: 700px) and (max-height: 700px) {
+  .q {
+    grid-template-columns: 36px minmax(0, 1fr) auto;
+    justify-items: start;
+    align-content: center;
+    align-items: center;
+    gap: 0 6px;
+    padding: 8px 10px;
+    text-align: left;
+  }
+  .q:has(:checked)::after {
+    grid-area: auto;
+    top: 7px;
+    right: 7px;
+    width: 22px;
+    height: 22px;
+    font-size: 13px;
+    line-height: 18px;
+  }
+  .q svg {
+    grid-area: 1 / 1 !important;
+    width: 36px;
+    height: 23px;
+  }
+  .q span {
+    grid-area: 1 / 2 / auto / 4 !important;
+  }
+  .q small {
+    grid-area: 2 / 1 / auto / 3 !important;
+    font-size: 13px;
+  }
+  .q small:lang(en) {
+    font-size: 12.5px;
+  }
+  .q small + small {
+    grid-area: 3 / 1 / auto / 4 !important;
+  }
+  .q em {
+    grid-area: 2 / 3 !important;
+    margin-top: 0;
+    font-size: 15px;
+  }
+}
+@media (min-width: 700px) and (max-height: 600px) {
+  #strip {
+    height: 48px;
+    margin-block: 6px;
+  }
+}
